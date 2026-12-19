@@ -4,7 +4,11 @@ An Android app for organizing study groups, built by a team of five for SEG2105 
 
 > The source code lives in the course's private repository, so this repo shows the app and my part of it rather than the code.
 
-**Demo video:** *link coming*
+## Demo video
+
+[![StudyHub demo video](https://img.youtube.com/vi/aHfeYw0F97g/hqdefault.jpg)](https://youtu.be/aHfeYw0F97g)
+
+[Watch the demo on YouTube](https://youtu.be/aHfeYw0F97g)
 
 ## What the app does
 
